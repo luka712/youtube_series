@@ -1,0 +1,10 @@
+node_modules/
+dist/
+dist-ssr/
+*.local
+*.log
+.idea/
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+*.sw?
