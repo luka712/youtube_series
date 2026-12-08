@@ -9,8 +9,6 @@ if (!gl) throw new Error("WebGL2 is not supported");
 // Step 2: load the KTX2 file.
 // Fetch the bytes and let libktx parse them into a texture object.
 async function loadKtx2File(ktxLib: any, url: string) {
-  // TODO: fetch the file, wrap the bytes in a Uint8Array
-  // and return new ktxLib.ktxTexture(...).
 }
 
 // Step 3: create the WebGL texture.
